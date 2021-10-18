@@ -1,5 +1,5 @@
 Welcome to the Team-Gogibber-of-DECO3500 wiki!
-(项目简介)
+
 # Promotional Material
 ## Poster
 
