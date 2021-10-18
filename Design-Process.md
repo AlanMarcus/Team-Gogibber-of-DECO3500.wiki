@@ -1,6 +1,7 @@
 # Process
 在早期设计阶段,我们团队专注于研究和参考文献,通过研究,最终决定了设计方向利用移动技术,使垃圾分类和回收更适用于生活中。之后我们进行了采访调查与数据分析,得到了有用的数据,发现大部分参与者对垃圾分类的理解很片面,而且他们对处理垃圾更倾向于扔掉而不是回收。
 ![Research Questionnaire](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Research%20Result.png)
+
 在收集和整理数据后,我们小组决定了目标受众公寓居民并且在公寓里使用外部设备和移动技术双结合,这样比单有一个移动技术更加吸引人们的注意。
 接下来我们就进入了原型设计和测试阶段。
 # Low-fidelity prototype
