@@ -8,5 +8,6 @@
 ![Mid-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Mid-fidelity%20prototype.png)
 我们使用think aloud进行测试,我们根据之前得到了反馈进行了更改,增加了一些功能如:扫描二维码后,选择是否使用app,在扔完回收物后可以在外置装备在进行称重换取积分,积分排行榜。
 # High-fidelity prototype
-[https://xd.adobe.com/view/e3640451-129a-4efa-8d80-5bec7bffec9d-b637/](XD flow link)
 在中保真后我们再次增加人与人之间的交流,在移动设备中增加了交流的论坛,用户可以在里面发出自己的物品,如有其他用户想要,可以在线上交流并获得自己想要的物品。
+
+[Xd flow link](https://xd.adobe.com/view/e3640451-129a-4efa-8d80-5bec7bffec9d-b637/)
