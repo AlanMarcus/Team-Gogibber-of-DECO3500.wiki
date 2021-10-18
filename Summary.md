@@ -1,7 +1,11 @@
 # Domain&Problem space
 我们关注于环境保护中的可回收废物管理领域。 现实生活中有很多废物回收和重复利用的服务,大多基于废物回收点和上门回收,也有专门用于二手物品出售的应用程序和网页,这些都依赖于用户自发的环保意识和出售二手物品的意愿。在经过我们的用户调查之后,我们发现了社区居民的回收意愿不强烈,为了鼓励用户的回收行为和避免浪费,我们为公寓住户设计了用于收集可回收物的管道系统和具有积分奖励和公寓二手物品交流平台的应用程序。
 # Deisign Opportunities
+Our platform includes both hardware and software categories. The hardware system is designed to facilitate residents to improve and develop good habits in waste recycling. The software application is designed to provide a platform for willing users to learn about waste recycling, motivate good waste recycling behaviour and efficient reuse of second-hand items.
 
+For the hardware system, the existing waste pipeline is only divided into two categories, recyclables and non-recyclables. As the classification of recyclables is not detailed enough, we have designed three sub-categories of pipes specifically for the recyclables pipe: recyclable bottles, recyclable clothing and recyclable paper products. As we considered that residents would not be able to use their phones while carrying bags in both hands, we designed the pipes to open automatically by means of a pressure sensor to allow users to place their recyclables. The screen is designed to inform residents of the type of pipe, recommend the use of the software and show the user a breakdown of points.
+
+For the software application, the notification module enables users to learn more about recycling and thus understand the importance of recycling. The Rewards module allows users to redeem their points for new recyclable gifts, thus providing an incentive for users to recycle and promote the software. The Share module allows users to post or find information about second-hand items so that unwanted second-hand items can be efficiently reused by other users.
 # Research
 ## Literture reasearch
 在设计和实施我们的设计理念之前,我们研究了基于激励机制的生活垃圾回收系统的文献,笔者提出“互联网+”的回收方式,并将垃圾回收系统融入到移动端的设计思路。用户可以使用移动端参与到垃圾回收系统,实现包括居民、收集者、回收企业和政府的各主体之间的信息共享,从而有效提高垃圾回收率。在另一篇文献中,笔者提出一种新颖的互动游戏概念,结合了社交和移动技术,玩家需要扫描城市垃圾桶上的二维码获得积分,然后兑换奖品,玩家在体验游戏的同时,可以了解垃圾管理的知识。这些给我们的设计理念带来了一些启发。
