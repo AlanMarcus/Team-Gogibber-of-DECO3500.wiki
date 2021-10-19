@@ -7,9 +7,29 @@ We then moved on to the prototyping and testing phase.
 # Low-fidelity prototype
 ![Low-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Low-fidelity%20prototype.png)
 We conducted a user survey and received some feedback from user testing, such as inadequate waste sorting, lack of specificity in waste sorting, unclear tips and lack of interaction.
+## Low Fidelity Evaluation
+After the preliminary design of the low-fidelity prototype was completed, we used Think aloud's evaluation method and invited 8 testers to conduct an online test to evaluate whether there were problems with our design concept process and whether the prototype could meet the needs of users.
+During the testing phase, the feedback we got was as follows:
+* User cannot open the pipe when he is holding a heavy object.
+* How to use the pipe to recycle garbage for users who do not use our software?
+* How to calculate Points?
 # Mid-fidelity prototype
 ![Mid-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Mid-fidelity%20prototype.png)
 We used think aloud to test it, and we made changes based on the feedback we received, adding features such as: scanning the QR code, choosing whether to use the app or not, weighing external equipment for points after throwing away the recycling, and a leaderboard of points.
+## Mid-Fidelity Evaluation
+After the preliminary design of the Zhongzheng prototype was completed, we used Co-design's evaluation method to invite family and friends to test and informed that it was an apartment plumbing system and waste recycling app. We set up the following tasks.
+### Task:
+1. Operate the piping system and place the recyclables in the corresponding piping.
+2. Choose to use the app and scan the QR code to get points.
+3. Enter the points redemption page.
+4. View achievements
+5. View the pipeline operation process in the application
+6. Read the environmental push
+After this test, the feedback we got is as follows:
+1. The user believes that based on usage habits, the QR code interface should be a separate page.
+2. More recycling time also means waste. The achievement system may cause users to generate more garbage.
+3. As an apartment tenant, I hope to have a platform for communication.
+4. The aesthetic design of the prototype can unify the color style.
 # High-fidelity prototype
 We have added human interaction to our mobile devices by adding a communication forum where users can send in their items and if other users want them, they can communicate online and get the items they want.
 
