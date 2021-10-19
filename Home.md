@@ -13,6 +13,6 @@ This is a system that combines both hardware and software. When a resident walks
 [Design Process](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/wiki/Design-Process)
 # Work Distribution
 * Wiki management -- Qiyao Xu
-* Poster & Promotional Material -- Yang Su / Xuefei Ni / Xiangyu Zhang / Hanting Zhao
+* Poster & Promotional Material & Design Process-- Yang Su / Xuefei Ni / Xiangyu Zhang / Hanting Zhao
 * Prototype -- Bohan Zhao
 
