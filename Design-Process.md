@@ -25,6 +25,7 @@ After the preliminary design of the Zhongzheng prototype was completed, we used 
 4. View achievements
 5. View the pipeline operation process in the application
 6. Read the environmental push
+
 After this test, the feedback we got is as follows:
 1. The user believes that based on usage habits, the QR code interface should be a separate page.
 2. More recycling time also means waste. The achievement system may cause users to generate more garbage.
