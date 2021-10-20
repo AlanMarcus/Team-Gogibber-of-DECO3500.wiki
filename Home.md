@@ -2,7 +2,7 @@ Welcome to the Team-Gogibber-of-DECO3500 wiki!
 
 # Promotional Material
 ## Poster
-
+<img src="https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Poster.png">
 ## Storyboard
 ![Story Board](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/story%20board.png)
 ## How it works
