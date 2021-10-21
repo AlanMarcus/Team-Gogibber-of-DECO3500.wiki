@@ -16,7 +16,7 @@ During the testing phase, the feedback we got was as follows:
 * How to calculate Points?
 # Mid-fidelity prototype
 
-We made changes to the physical interaction of the prototype based on the feedback we got before, and added a pressure sensor. When the user stands on the pressure sensor, the pipe door will automatically open, so there is no need to worry about carrying heavy objects. Some functions have been added, such as: After scanning the QR code, the user chooses whether to use the app, and after throwing away the recyclables, the external equipment can weigh the recyclables on the block in exchange for points. 
+We made changes to the physical interaction of the prototype based on the feedback we got before, and added a pressure sensor. When the user stands on the pressure sensor, the pipe door will automatically open, so there is no need to worry about carrying heavy objects. Some functions have been added, such as: After scanning the QR code, the user chooses whether to use the app, and after throwing away the recyclables, the external equipment can weigh the recyclables on the flap in exchange for points. 
 ![Midium-fidelity storyboard](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Medium-prototype%20storyboard.png)
 In terms of applications, we started the design based on the notification module and the reward module.
 ![Mid-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Mid-fidelity%20prototype.png)
