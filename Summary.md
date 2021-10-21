@@ -8,17 +8,17 @@ For the hardware system, the existing waste pipeline is only divided into two ca
 For the software application, the notification module enables users to learn more about recycling and thus understand the importance of recycling. The Rewards module allows users to redeem their points for new recyclable gifts, thus providing an incentive for users to recycle and promote the software. The Share module allows users to post or find information about second-hand items so that unwanted second-hand items can be efficiently reused by other users.
 # Research
 ## Literture reasearch
-Prior to designing and implementing our design concept, we studied the literature on incentive-based domestic waste recycling systems and proposed an 'internet+' approach to recycling, incorporating a mobile design for the system. Users can participate in the system using mobile devices to share information between residents, collectors, recycling companies and the government, thus effectively increasing the recycling rate. In another paper, the author proposes a novel interactive game concept that combines social and mobile technologies, in which players need to scan QR codes on city waste bins to earn points and then redeem them for prizes. This has inspired our design concept.
+Prior to designing and implementing our design concept, we studied the literature on incentive-based domestic waste recycling systems and proposed an 'internet+' approach to recycling, incorporating a mobile design for the system[1]. Users can participate in the system using mobile devices to share information between residents, collectors, recycling companies and the government, thus effectively increasing the recycling rate. In another paper, the author proposes a novel interactive game concept that combines social and mobile technologies[2], in which players need to scan QR codes on city waste bins to earn points and then redeem them for prizes. This has inspired our design concept.
 # How is it social?
 The social function of our software is based on the exchange of used or unwanted items between users. Users can select used items that other users are interested in posting and communicate with them online in the software. The direct communication between users helps them understand each other's intentions and get the items they need. In addition, the software has a leaderboard function, which allows users to check their points and likes of the highest ranked users. We believe that the likes between users will increase the motivation of users to use the software.
 # How is it mobile?
 Our app can be downloaded from any smart device with an internet connection, which means there is no geographical restriction on the app.
 # Reference
-Zhou, J., Jiang, P., Yang, J., & Liu, X. (2021). Designing a smart incentive-based recycling 
+[1]Zhou, J., Jiang, P., Yang, J., & Liu, X. (2021). Designing a smart incentive-based recycling 
 system for household recyclable waste. Waste Management (Elmsford), 123, 142–153. 
 https://doi.org/10.1016/j.wasman.2021.01.030
 
-Aguiar-Castillo Lidia, Rufo-Torres Julio, De Saa-Pérez Petra, & Perez-Jimenez Rafael. 
+[2]Aguiar-Castillo Lidia, Rufo-Torres Julio, De Saa-Pérez Petra, & Perez-Jimenez Rafael. 
 (2018). How to Encourage Recycling Behaviour? The Case of WasteApp: A Gamified 
 Mobile Application. Sustainability (Basel, Switzerland), 10(5), 1544. 
 https://doi.org/10.3390/su10051544
