@@ -17,6 +17,7 @@ Our app can be downloaded from any smart device with an internet connection, whi
 Zhou, J., Jiang, P., Yang, J., & Liu, X. (2021). Designing a smart incentive-based recycling 
 system for household recyclable waste. Waste Management (Elmsford), 123, 142–153. 
 https://doi.org/10.1016/j.wasman.2021.01.030
+
 Aguiar-Castillo Lidia, Rufo-Torres Julio, De Saa-Pérez Petra, & Perez-Jimenez Rafael. 
 (2018). How to Encourage Recycling Behaviour? The Case of WasteApp: A Gamified 
 Mobile Application. Sustainability (Basel, Switzerland), 10(5), 1544. 
