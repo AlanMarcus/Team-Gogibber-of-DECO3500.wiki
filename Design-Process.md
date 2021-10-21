@@ -6,7 +6,7 @@ After collecting and collating data, our team decided on a target audience of fl
 We then moved on to the prototyping and testing phase.
 # Low-fidelity prototype
 ![Low-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Low-fidelity%20prototype.png)
-We conducted a user survey and received some feedback from user testing, such as inadequate waste sorting, lack of specificity in waste sorting, unclear tips and lack of interaction. The prototype of our design is to set up multiple recycling pipes in the apartment. Users need to scan the QR code to use the pipes and earn points to exchange for daily necessities.
+We carry out our design based on some feedback obtained from user surveys, such as insufficient garbage classification, lack of pertinence in garbage classification, unclear prompts, lack of interaction, etc. The prototype of our design is to set up multiple recycling pipes in the apartment. Users need to scan the QR code to use the pipes and earn points to exchange for daily necessities.
 ## Low Fidelity Evaluation
 After the preliminary design of the low-fidelity prototype was completed, we used Think aloud's evaluation method and invited 8 testers to conduct an online test to evaluate whether there were problems with our design concept process and whether the prototype could meet the needs of users.
 During the testing phase, the feedback we got was as follows:
