@@ -1,4 +1,4 @@
-# Process
+# User research
 In the early stages of design, our team focused on research and literature, which led to the decision to use mobile technology to make waste sorting and recycling more relevant in their lives. We then carried out interviews and data analysis, which yielded useful data. We found that most of the participants had a very partial understanding of waste separation and that they preferred to throw away their waste rather than recycle it.
 ![Research Questionnaire](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Research%20Result.png)
 
