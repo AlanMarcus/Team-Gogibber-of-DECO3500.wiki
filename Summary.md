@@ -13,3 +13,11 @@ Prior to designing and implementing our design concept, we studied the literatur
 The social function of our software is based on the exchange of used or unwanted items between users. Users can select used items that other users are interested in posting and communicate with them online in the software. The direct communication between users helps them understand each other's intentions and get the items they need. In addition, the software has a leaderboard function, which allows users to check their points and likes of the highest ranked users. We believe that the likes between users will increase the motivation of users to use the software.
 # How is it mobile?
 Our app can be downloaded from any smart device with an internet connection, which means there is no geographical restriction on the app.
+# Reference
+Zhou, J., Jiang, P., Yang, J., & Liu, X. (2021). Designing a smart incentive-based recycling 
+system for household recyclable waste. Waste Management (Elmsford), 123, 142–153. 
+https://doi.org/10.1016/j.wasman.2021.01.030
+Aguiar-Castillo Lidia, Rufo-Torres Julio, De Saa-Pérez Petra, & Perez-Jimenez Rafael. 
+(2018). How to Encourage Recycling Behaviour? The Case of WasteApp: A Gamified 
+Mobile Application. Sustainability (Basel, Switzerland), 10(5), 1544. 
+https://doi.org/10.3390/su10051544
