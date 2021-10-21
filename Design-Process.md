@@ -5,8 +5,9 @@ In the early stages of design, our team focused on research and literature, whic
 After collecting and collating data, our team decided on a target audience of flat dwellers and used a combination of external devices and mobile technology in the flats, which would attract more attention than having a mobile technology alone.
 We then moved on to the prototyping and testing phase.
 # Low-fidelity prototype
-![Low-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Low-fidelity%20prototype.png)
 We carry out our design based on some feedback obtained from user surveys, such as insufficient garbage classification, lack of pertinence in garbage classification, unclear prompts, lack of interaction, etc. The prototype of our design is to set up multiple recycling pipes in the apartment. Users need to scan the QR code to use the pipes and earn points to exchange for daily necessities.
+![Low-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Low-fidelity%20prototype.png)
+
 ## Low Fidelity Evaluation
 After the preliminary design of the low-fidelity prototype was completed, we used Think aloud evaluation method and invited 8 testers to conduct an online test to evaluate whether there were problems with our design concept process and whether the prototype could meet the needs of users.
 During the testing phase, the feedback we got was as follows:
