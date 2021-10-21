@@ -39,7 +39,7 @@ After the mid-fidelity prototype evaluation, we decided to increase the communic
 ![Share module](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Share%20module.png)
 If other users want, they can communicate online and get what they want. 
 ![Have a chat](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Have%20a%20chat.png)
-In addition, we adjusted the icon in the bottom bar of the software, placing Notification on the home page, followed by the reward, share, and account pages. We designed and beautified the layout in detail. As for the achievement system, due to its negative impact, we have deleted this feature in the software.
+In addition, we adjusted the icon in the bottom bar of the software, placing Notification on the home page, followed by the Reward, Share, and Account pages. We designed and beautified the layout in detail. As for the achievement system, due to its negative impact, we have deleted this feature in the software.
 ![Interface](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Interface.png)
 
 [Xd flow link](https://xd.adobe.com/view/e3640451-129a-4efa-8d80-5bec7bffec9d-b637/)
