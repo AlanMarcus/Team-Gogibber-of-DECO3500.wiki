@@ -22,3 +22,5 @@ https://doi.org/10.1016/j.wasman.2021.01.030
 (2018). How to Encourage Recycling Behaviour? The Case of WasteApp: A Gamified 
 Mobile Application. Sustainability (Basel, Switzerland), 10(5), 1544. 
 https://doi.org/10.3390/su10051544
+
+The images used in the process of making Prototype come from pixels, https://www.pexels.com/
