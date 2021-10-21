@@ -17,7 +17,7 @@ During the testing phase, the feedback we got was as follows:
 ![Mid-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Mid-fidelity%20prototype.png)
 We used think aloud to test it, and we made changes based on the feedback we received, adding features such as: scanning the QR code, choosing whether to use the app or not, weighing external equipment for points after throwing away the recycling, and a leaderboard of points.
 ## Mid-Fidelity Evaluation
-After the preliminary design of the Zhongzheng prototype was completed, we used Co-design's evaluation method to invite family and friends to test and informed that it was an apartment plumbing system and waste recycling app. We set up the following tasks.
+After the preliminary design of the Mid-fidelity prototype was completed, we used Co-design's evaluation method to invite family and friends to test and informed that it was an apartment plumbing system and waste recycling app. We set up the following tasks.
 ### Task:
 1. Operate the piping system and place the recyclables in the corresponding piping.
 2. Choose to use the app and scan the QR code to get points.
