@@ -14,8 +14,11 @@ During the testing phase, the feedback we got was as follows:
 * How to use the pipe to recycle garbage for users who do not use our software?
 * How to calculate Points?
 # Mid-fidelity prototype
+
+We made changes to the physical interaction of the prototype based on the feedback we got before, and added a pressure sensor. When the user stands on the pressure sensor, the pipe door will automatically open, so there is no need to worry about carrying heavy objects. Some functions have been added, such as: After scanning the QR code, the user chooses whether to use the app, and after throwing away the recyclables, the external equipment can be weighed in exchange for points. 
+![Midium-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Medium-prototype%20storyboard.png)
+In terms of applications, we have added a ranking list.
 ![Mid-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Mid-fidelity%20prototype.png)
-We made changes to the physical interaction of the prototype based on the feedback we got before, and added a pressure sensor. When the user stands on the pressure sensor, the pipe door will automatically open, so there is no need to worry about carrying heavy objects. Some functions have been added, such as: After scanning the QR code, the user chooses whether to use the app, and after throwing away the recyclables, the external equipment can be weighed in exchange for points. In terms of applications, we have added a ranking list.
 ## Mid-Fidelity Evaluation
 After the preliminary design of the Mid-fidelity prototype was completed, we used Co-design's evaluation method to invite family and friends to test and informed that it was an apartment plumbing system and waste recycling app. We set up the following tasks.
 ### Task:
