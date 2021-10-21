@@ -35,7 +35,7 @@ After this test, the feedback we got is as follows:
 3. As an apartment tenant, I hope to have a platform for communication.
 4. The aesthetic design of the prototype can unify the color style.
 # High-fidelity prototype
-After the mid-fidelity, we decided to increase the communication between apartment residents on the basis of the original notification module and reward module based on the feedback, and added a communication forum in the mobile device, where users can post their own items. 
+After the mid-fidelity prototype evaluation, we decided to increase the communication between apartment residents on the basis of the original notification module and reward module based on the feedback, and added a communication forum in the mobile device, where users can post their own items. 
 ![Share module](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Share%20module.png)
 If other users want, they can communicate online and get what they want. 
 ![Have a chat](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Have%20a%20chat.png)
