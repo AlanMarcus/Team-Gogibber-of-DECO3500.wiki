@@ -8,14 +8,14 @@ We then moved on to the prototyping and testing phase.
 ![Low-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Images/Low-fidelity%20prototype.png)
 We carry out our design based on some feedback obtained from user surveys, such as insufficient garbage classification, lack of pertinence in garbage classification, unclear prompts, lack of interaction, etc. The prototype of our design is to set up multiple recycling pipes in the apartment. Users need to scan the QR code to use the pipes and earn points to exchange for daily necessities.
 ## Low Fidelity Evaluation
-After the preliminary design of the low-fidelity prototype was completed, we used Think aloud's evaluation method and invited 8 testers to conduct an online test to evaluate whether there were problems with our design concept process and whether the prototype could meet the needs of users.
+After the preliminary design of the low-fidelity prototype was completed, we used Think aloud evaluation method and invited 8 testers to conduct an online test to evaluate whether there were problems with our design concept process and whether the prototype could meet the needs of users.
 During the testing phase, the feedback we got was as follows:
 * User cannot open the pipe when he is holding a heavy object.
 * How to use the pipe to recycle garbage for users who do not use our software?
 * How to calculate Points?
 # Mid-fidelity prototype
 ![Mid-fidelity prototype](https://github.com/AlanMarcus/Team-Gogibber-of-DECO3500/blob/main/Mid-fidelity%20prototype.png)
-We used think aloud to test it, and we made changes based on the feedback we received, adding features such as: scanning the QR code, choosing whether to use the app or not, weighing external equipment for points after throwing away the recycling, and a leaderboard of points.
+We made changes based on the feedback we received, adding features such as: scanning the QR code, choosing whether to use the app or not, weighing external equipment for points after throwing away the recycling, and a leaderboard of points.
 ## Mid-Fidelity Evaluation
 After the preliminary design of the Mid-fidelity prototype was completed, we used Co-design's evaluation method to invite family and friends to test and informed that it was an apartment plumbing system and waste recycling app. We set up the following tasks.
 ### Task:
