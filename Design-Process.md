@@ -32,6 +32,6 @@ After this test, the feedback we got is as follows:
 3. As an apartment tenant, I hope to have a platform for communication.
 4. The aesthetic design of the prototype can unify the color style.
 # High-fidelity prototype
-We have added human interaction to our mobile devices by adding a communication forum where users can send in their items and if other users want them, they can communicate online and get the items they want.
+After the mid-fidelity, we decided to increase the communication between apartment residents on the basis of the original notification module and reward module based on the feedback, and added a communication forum in the mobile device, where users can post their own items. If other users want, they can communicate online and get what they want. In addition, we adjusted the icon in the bottom bar of the software, placing Notification on the home page, followed by the reward, share, and account pages. We designed and beautified the layout in detail. As for the achievement system, due to its negative impact, we have deleted this feature in the software.
 
 [Xd flow link](https://xd.adobe.com/view/e3640451-129a-4efa-8d80-5bec7bffec9d-b637/)
