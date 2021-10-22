@@ -23,4 +23,12 @@ https://doi.org/10.1016/j.wasman.2021.01.030
 Mobile Application. Sustainability (Basel, Switzerland), 10(5), 1544. 
 https://doi.org/10.3390/su10051544
 
-The images used in the process of making Prototype come from pixels, https://www.pexels.com/
+[Images]
+Notification module：
+“One Earth - environmental short film - youtube.” [Online]. Available: https://www.youtube.com/watch?v=QQYgCxu988s. [Accessed: 22-Oct-2021].
+
+“How is it recycled?,” How is it recycled? | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge/how-is-it-recycled. [Accessed: 22-Oct-2021].
+
+“Recycling knowledge,” Recycling knowledge | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge. [Accessed: 22-Oct-2021].
+
+I. Depositphotos, “Icono de la Papelera de reciclaje Completo Vektörler - Sayfa 3: Icono de la Papelera de reciclaje Completo Vektör çizimler, Vektörel Grafik: Depositphotos®,” Depositphotos. [Online]. Available: https://tr.depositphotos.com/vector-images/icono-de-la-papelera-de-reciclaje-completo.html?offset=200. [Accessed: 22-Oct-2021].
