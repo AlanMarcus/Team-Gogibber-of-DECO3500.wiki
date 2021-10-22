@@ -24,13 +24,72 @@ Mobile Application. Sustainability (Basel, Switzerland), 10(5), 1544.
 https://doi.org/10.3390/su10051544
 
 [Images]
+
 Notification module：
 
 
-[1]“One Earth - environmental short film - youtube.” [Online]. Available: https://www.youtube.com/watch?v=QQYgCxu988s. [Accessed: 22-Oct-2021].
+[3]“One Earth - environmental short film - youtube.” [Online]. Available: https://www.youtube.com/watch?v=QQYgCxu988s. [Accessed: 22-Oct-2021].
 
-[2]“How is it recycled?,” How is it recycled? | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge/how-is-it-recycled. [Accessed: 22-Oct-2021].
+[4]“How is it recycled?,” How is it recycled? | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge/how-is-it-recycled. [Accessed: 22-Oct-2021].
 
-[3]“Recycling knowledge,” Recycling knowledge | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge. [Accessed: 22-Oct-2021].
+[5]“Recycling knowledge,” Recycling knowledge | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge. [Accessed: 22-Oct-2021].
 
-[4]I. Depositphotos, “Icono de la Papelera de reciclaje Completo Vektörler - Sayfa 3: Icono de la Papelera de reciclaje Completo Vektör çizimler, Vektörel Grafik: Depositphotos®,” Depositphotos. [Online]. Available: https://tr.depositphotos.com/vector-images/icono-de-la-papelera-de-reciclaje-completo.html?offset=200. [Accessed: 22-Oct-2021].
+[6]I. Depositphotos, “Icono de la Papelera de reciclaje Completo Vektörler - Sayfa 3: Icono de la Papelera de reciclaje Completo Vektör çizimler, Vektörel Grafik: Depositphotos®,” Depositphotos. [Online]. Available: https://tr.depositphotos.com/vector-images/icono-de-la-papelera-de-reciclaje-completo.html?offset=200. [Accessed: 22-Oct-2021].
+
+Reward module：
+
+[7]“Natural toiletries and towels on stool · Free Stock Photo.” [Online]. Available: https://www.pexels.com/photo/natural-toiletries-and-towels-on-stool-4210371/. [Accessed: 22-Oct-2021].
+
+[8]“Pencils in stainless steel bucket · Free Stock Photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/pencils-in-stainless-steel-bucket-159644/. [Accessed: 22-Oct-2021].
+
+[9]“Set of natural wooden toothbrushes in white holder · free ...” [Online]. Available: https://www.pexels.com/photo/set-of-natural-wooden-toothbrushes-in-white-holder-4202917/. [Accessed: 22-Oct-2021].
+
+[10]“Stack of toilet paper rolls · Free Stock Photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/stack-of-toilet-paper-rolls-3958198/. [Accessed: 22-Oct-2021].
+
+[11]“Brown wooden toothbrush on white background · Free Stock Photo.” [Online]. Available: https://www.pexels.com/photo/brown-wooden-toothbrush-on-white-background-4202463/. [Accessed: 22-Oct-2021].
+
+[12]“Directly above view of bamboo cutlery and plate · free ...” [Online]. Available: https://www.pexels.com/photo/directly-above-view-of-bamboo-cutlery-and-plate-9859315/. [Accessed: 22-Oct-2021].
+
+[13]“Seed saving,” Ethical Consumer, 03-Jul-2019. [Online]. Available: https://www.ethicalconsumer.org/home-garden/seed-saving. [Accessed: 22-Oct-2021].
+
+[14]
+
+Share module：
+“Boxes inside a vehicle · Free Stock Photo - pexels.com.” [Online]. Available: https://www.pexels.com/photo/boxes-inside-a-vehicle-5025512/. [Accessed: 22-Oct-2021].
+
+“Black guitar on brown leather sofa near window · free ...” [Online]. Available: https://www.pexels.com/photo/black-guitar-on-brown-leather-sofa-near-window-2105038/. [Accessed: 22-Oct-2021].
+
+“Person holding pink suede long waller · free stock photo.” [Online]. Available: https://www.pexels.com/photo/person-holding-pink-suede-long-waller-910122/. [Accessed: 22-Oct-2021].
+
+“Gagdets on wooden surface · Free Stock Photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/gagdets-on-wooden-surface-325153/. [Accessed: 22-Oct-2021].
+
+
+“Clothes hanged on clothes rack · Free Stock Photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/clothes-hanged-on-clothes-rack-3965545/. [Accessed: 22-Oct-2021].
+
+“Black and silver coffee maker beside White Ceramic Wall ...” [Online]. Available: https://www.pexels.com/photo/black-and-silver-coffee-maker-beside-white-ceramic-wall-tiles-4816265/. [Accessed: 22-Oct-2021].
+
+“Person hanging a cooking pot · Free Stock Photo.” [Online]. Available: https://www.pexels.com/photo/person-hanging-a-cooking-pot-6874245/. [Accessed: 22-Oct-2021].
+
+“Orange and black leather satchel bag · free stock photo.” [Online]. Available: https://www.pexels.com/photo/orange-and-black-leather-satchel-bag-1152077/. [Accessed: 22-Oct-2021].
+
+“Fashionable handbag placed on shelf in modern store · free ...” [Online]. Available: https://www.pexels.com/photo/fashionable-handbag-placed-on-shelf-in-modern-store-6310184/. [Accessed: 22-Oct-2021].
+
+“White and Blue Tote Bag” [Online]. Available: https://www.pexels.com/photo/wood-vacation-art-street-8954490/. [Accessed: 22-Oct-2021].
+
+“Person holding black backpack · Free Stock Photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/person-holding-black-backpack-3731256/. [Accessed: 22-Oct-2021].
+
+“Black Microsoft Xbox Game Controller · free stock photo.” [Online]. Available: https://www.pexels.com/photo/black-microsoft-xbox-game-controller-1298601. [Accessed: 22-Oct-2021].
+
+“Retro Radio with metal front placed on wooden table · free ...” [Online]. Available: https://www.pexels.com/photo/retro-radio-with-metal-front-placed-on-wooden-table-6368910/. [Accessed: 22-Oct-2021].
+
+“Pink nintendo 3DS · Free Stock Photo - pexels.com.” [Online]. Available: https://www.pexels.com/photo/pink-nintendo-3ds-1367036/. [Accessed: 22-Oct-2021].
+
+“Black and red headphones · free stock photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/audio-headphone-hearing-mp3-1591/. [Accessed: 22-Oct-2021].
+“Gray and black striped crew-neck top · Free Stock Photo.” [Online]. Available: https://www.pexels.com/photo/gray-and-black-striped-crew-neck-top-45982/. [Accessed: 22-Oct-2021].
+
+“Woman showing green knitted pullover on hanger · free ...” [Online]. Available: https://www.pexels.com/photo/woman-showing-green-knitted-pullover-on-hanger-6577698/. [Accessed: 22-Oct-2021].
+
+“Trendy feminine Cardigan placed on soft textile · free ...” [Online]. Available: https://www.pexels.com/photo/trendy-feminine-cardigan-placed-on-soft-textile-6347528/. [Accessed: 22-Oct-2021].
+
+“Two hanged blue stonewash and blue jeans · Free Stock Photo.” [Online]. Available: https://www.pexels.com/photo/two-hanged-blue-stonewash-and-blue-jeans-1082528/. [Accessed: 22-Oct-2021].
+
