@@ -25,10 +25,12 @@ https://doi.org/10.3390/su10051544
 
 [Images]
 Notification module：
-“One Earth - environmental short film - youtube.” [Online]. Available: https://www.youtube.com/watch?v=QQYgCxu988s. [Accessed: 22-Oct-2021].
 
-“How is it recycled?,” How is it recycled? | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge/how-is-it-recycled. [Accessed: 22-Oct-2021].
 
-“Recycling knowledge,” Recycling knowledge | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge. [Accessed: 22-Oct-2021].
+[1]“One Earth - environmental short film - youtube.” [Online]. Available: https://www.youtube.com/watch?v=QQYgCxu988s. [Accessed: 22-Oct-2021].
 
-I. Depositphotos, “Icono de la Papelera de reciclaje Completo Vektörler - Sayfa 3: Icono de la Papelera de reciclaje Completo Vektör çizimler, Vektörel Grafik: Depositphotos®,” Depositphotos. [Online]. Available: https://tr.depositphotos.com/vector-images/icono-de-la-papelera-de-reciclaje-completo.html?offset=200. [Accessed: 22-Oct-2021].
+[2]“How is it recycled?,” How is it recycled? | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge/how-is-it-recycled. [Accessed: 22-Oct-2021].
+
+[3]“Recycling knowledge,” Recycling knowledge | Recycle Now. [Online]. Available: https://www.recyclenow.com/recycling-knowledge. [Accessed: 22-Oct-2021].
+
+[4]I. Depositphotos, “Icono de la Papelera de reciclaje Completo Vektörler - Sayfa 3: Icono de la Papelera de reciclaje Completo Vektör çizimler, Vektörel Grafik: Depositphotos®,” Depositphotos. [Online]. Available: https://tr.depositphotos.com/vector-images/icono-de-la-papelera-de-reciclaje-completo.html?offset=200. [Accessed: 22-Oct-2021].
