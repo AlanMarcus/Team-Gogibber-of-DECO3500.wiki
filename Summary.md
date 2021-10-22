@@ -52,9 +52,12 @@ Reward module：
 
 [13]“Seed saving,” Ethical Consumer, 03-Jul-2019. [Online]. Available: https://www.ethicalconsumer.org/home-garden/seed-saving. [Accessed: 22-Oct-2021].
 
-[14]
+[14]“Set of Disposable Paper Coffee Cups · free stock photo.” [Online]. Available: https://www.pexels.com/photo/set-of-disposable-paper-coffee-cups-4349942/. [Accessed: 22-Oct-2021]. 
 
 Share module：
+
+[Pre-owned Object]
+
 [15]“Boxes inside a vehicle · Free Stock Photo - pexels.com.” [Online]. Available: https://www.pexels.com/photo/boxes-inside-a-vehicle-5025512/. [Accessed: 22-Oct-2021].
 
 [16]“Black guitar on brown leather sofa near window · free ...” [Online]. Available: https://www.pexels.com/photo/black-guitar-on-brown-leather-sofa-near-window-2105038/. [Accessed: 22-Oct-2021].
@@ -70,6 +73,8 @@ Share module：
 
 [21]“Person hanging a cooking pot · Free Stock Photo.” [Online]. Available: https://www.pexels.com/photo/person-hanging-a-cooking-pot-6874245/. [Accessed: 22-Oct-2021].
 
+[Bags]
+
 [22]“Orange and black leather satchel bag · free stock photo.” [Online]. Available: https://www.pexels.com/photo/orange-and-black-leather-satchel-bag-1152077/. [Accessed: 22-Oct-2021].
 
 [23]“Fashionable handbag placed on shelf in modern store · free ...” [Online]. Available: https://www.pexels.com/photo/fashionable-handbag-placed-on-shelf-in-modern-store-6310184/. [Accessed: 22-Oct-2021].
@@ -78,6 +83,8 @@ Share module：
 
 [25]“Person holding black backpack · Free Stock Photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/person-holding-black-backpack-3731256/. [Accessed: 22-Oct-2021].
 
+[Entertainment device]
+
 [26]“Black Microsoft Xbox Game Controller · free stock photo.” [Online]. Available: https://www.pexels.com/photo/black-microsoft-xbox-game-controller-1298601. [Accessed: 22-Oct-2021].
 
 [27]“Retro Radio with metal front placed on wooden table · free ...” [Online]. Available: https://www.pexels.com/photo/retro-radio-with-metal-front-placed-on-wooden-table-6368910/. [Accessed: 22-Oct-2021].
@@ -85,6 +92,8 @@ Share module：
 [28]“Pink nintendo 3DS · Free Stock Photo - pexels.com.” [Online]. Available: https://www.pexels.com/photo/pink-nintendo-3ds-1367036/. [Accessed: 22-Oct-2021].
 
 [29]“Black and red headphones · free stock photo - PEXELS.” [Online]. Available: https://www.pexels.com/photo/audio-headphone-hearing-mp3-1591/. [Accessed: 22-Oct-2021].
+
+[Clothes]
 
 [30]“Gray and black striped crew-neck top · Free Stock Photo.” [Online]. Available: https://www.pexels.com/photo/gray-and-black-striped-crew-neck-top-45982/. [Accessed: 22-Oct-2021].
 
