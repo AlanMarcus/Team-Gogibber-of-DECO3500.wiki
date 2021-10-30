@@ -1,4 +1,4 @@
-Welcome to the Team-Gogibber-of-DECO3500 wiki!
+Welcome to the Team-GoBigger-of-DECO3500 Wiki!
 
 # Promotional Material
 ## Poster
